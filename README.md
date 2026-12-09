@@ -155,32 +155,6 @@ Explore my other projects covering web development, Android applications, progra
 </p>
 
 ---
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=itsroshan09&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"
-    alt="GitHub Statistics"
-    height="165"
-  />
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=itsroshan09&layout=compact&theme=tokyonight&hide_border=true"
-    alt="Most Used Languages"
-    height="165"
-  />
-</p>
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com?user=itsroshan09&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
-
-</div>
-
----
-
 ## 🎯 Current Learning Goals
 
 - Strengthening Java and object-oriented programming fundamentals.
