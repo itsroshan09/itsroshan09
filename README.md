@@ -1,66 +1,205 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0e75b6&height=250&section=header&text=Roshan%20Patil&fontSize=80&animation=fadeIn&fontAlignY=35&desc=Web%20•%20Android%20•%20Java%20Developer&descAlignY=55&descAlign=50" width="100%"/>
-
-  <a href="https://git.io/typing-svg">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=25&pause=1000&color=4DD0E1&center=true&vCenter=true&width=435&lines=Building+Scalable+Solutions;Clean+Code+Enthusiast;Hackathon+Winner+%F0%9F%8F%86;Engineering+Student">
-      <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=25&pause=1000&color=3F51B5&center=true&vCenter=true&width=435&lines=Building+Scalable+Solutions;Clean+Code+Enthusiast;Hackathon+Winner+%F0%9F%8F%86;Engineering+Student" alt="Typing SVG" />
-    </picture>
-  </a>
-
-  <br/><br/>
-
-  <a href="https://www.linkedin.com/in/roshan-patil-developer/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:patilroshankishor@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://github.com/itsroshan09">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-
-  <br/><br/>
-  
-  <i>“Building real-world solutions with clean code, strong fundamentals, and scalable design.”</i>
-</div>
-
----
-
-### 🚀 About Me
-
-<img align="right" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="180" />
-
-🎓 **Bachelor of Engineering – Computer Engineering** 💻 Focused on building **scalable Web, Android & Full-Stack applications** 🔥 Delivered **20+ real-world projects** with clean architecture  
-🌱 Actively learning **Advanced Backend Systems & Architecture**
-
-**🏆 Trophy Case**
-* 🥇 **2nd Place** – CodeZila Hackathon (VIT Pune)
-* 👥 **Best Team** – CodeVerse Hackathon
-
----
-
-### 🛠️ Tech Stack
+# Hi, I'm Roshan Patil 👋
 
 <div align="center">
 
-| **Languages** | **Web & App** | **Tools & DB** |
-|:---:|:---:|:---:|
-| ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) <br/> ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) <br/> ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) | ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white) <br/> ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) <br/> ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) | ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white) <br/> ![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=Firebase&logoColor=white) <br/> ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) |
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0e75b6&height=250&section=header&text=Roshan%20Patil&fontSize=80&animation=fadeIn&fontAlignY=35&desc=Java%20%7C%20Full%20Stack%20%7C%20Backend%20Developer&descAlignY=55&descAlign=50" width="100%" alt="Roshan Patil profile banner"/>
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3F51B5&center=true&vCenter=true&width=600&lines=Java+Backend+Developer;Full+Stack+Application+Developer;Building+Real-World+Projects;Learning+System+Design+%26+Architecture" alt="Typing SVG"/>
+
+<br/><br/>
+
+<a href="https://www.linkedin.com/in/roshan-patil-dev/">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="mailto:patilroshankishor@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+<a href="https://github.com/itsroshan09">
+<img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+
+<br/><br/>
+
+<i>"Building practical software through clean code, strong fundamentals, and continuous learning."</i>
 
 </div>
 
 ---
 
+## 👨‍💻 About Me
 
+<img align="right" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="180" alt="Developer animation"/>
 
-### 🧠 Experience Distribution
+- 🎓 Computer Engineering student.
+- 💻 Interested in Java backend and full-stack development.
+- 🚀 Building real-world web and Android applications.
+- 🏗️ Learning software architecture, Hibernate, Spring Boot, and system design.
+- 🔐 Interested in authentication, database design, API development, and application security.
+- 🧪 Focused on writing testable and maintainable code.
+- 🌱 Continuously improving my engineering and problem-solving skills.
 
-```mermaid
-pie
-    title "Dev Focus Area"
-    "Web Development" : 40
-    "Android Development" : 25
-    "Backend (Django/PHP)" : 20
-    "Databases & Tools" : 10
-    "Problem Solving" : 5
+**Current focus:** Building production-style Java applications using Spring Boot, PostgreSQL, React, and TypeScript.
+
+<br clear="right"/>
+
+## 🏆 Achievements
+
+- 🥈 **2nd Place** — CodeZila Hackathon, VIT Pune.
+- 👥 **Best Team** — CodeVerse Hackathon.
+- 🚀 Built and explored **20+ projects** across different technologies.
+
+---
+
+## 🚀 Featured Projects
+
+### 1. DevOpsHub — Engineering Incident Management Platform
+
+<a href="https://devopshub-seven.vercel.app">
+<img src="https://img.shields.io/badge/Live%20Demo-Visit%20Application-0e75b6?style=for-the-badge" alt="Live Demo"/>
+</a>
+<a href="https://github.com/itsroshan09/DevOpsHub">
+<img src="https://img.shields.io/badge/Source%20Code-GitHub-black?style=for-the-badge&logo=github" alt="Source Code"/>
+</a>
+
+A full-stack incident management application that centralizes incident reporting, assignment, investigation, tracking, and resolution.
+
+**Technology Stack:**
+
+- Java 21, Spring Boot 4
+- Spring Security, Spring Data JPA, Hibernate
+- PostgreSQL, Flyway
+- React, TypeScript, Vite
+- Docker, GitHub Actions
+- Render, Neon, Vercel
+
+**Key Engineering Features:**
+
+- Role-based authorization with ADMIN, RESPONDER, and VIEWER roles.
+- Incident lifecycle and severity management.
+- Incident assignment and investigation updates.
+- Audit events and activity tracking.
+- JWT authentication and refresh-token handling.
+- Database migrations using Flyway.
+- Automated backend and frontend tests.
+- Production deployment with separate frontend and backend services.
+
+**Verified Quality Metrics:**
+
+| Metric | Result |
+|---|---:|
+| Backend automated tests | 155 passed |
+| Frontend automated tests | 22 passed |
+| Total automated tests | **177 passed** |
+| Frontend lint | Passed |
+| Frontend production build | Passed |
+| GitHub Actions CI | Passed |
+
+**Architecture:** Modular Monolith.
+
+### 2. More Projects
+
+Explore my other projects covering web development, Android applications, programming, and database-driven applications.
+
+👉 [Explore all my GitHub repositories](https://github.com/itsroshan09?tab=repositories)
+
+---
+
+## 🛠️ Technical Skills
+
+### Programming Languages
+
+<p>
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
+<img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
+</p>
+
+### Backend Development
+
+<p>
+<img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot"/>
+<img src="https://img.shields.io/badge/Spring%20Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white" alt="Spring Security"/>
+<img src="https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white" alt="Hibernate"/>
+<img src="https://img.shields.io/badge/REST%20APIs-02569B?style=for-the-badge" alt="REST APIs"/>
+<img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django"/>
+</p>
+
+### Frontend Development
+
+<p>
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
+<img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS"/>
+</p>
+
+### Databases
+
+<p>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
+<img src="https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=firebase&logoColor=white" alt="Firebase"/>
+</p>
+
+### Tools & DevOps
+
+<p>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
+<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
+<img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" alt="Maven"/>
+<img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white" alt="IntelliJ IDEA"/>
+</p>
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=itsroshan09&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub statistics"/>
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=itsroshan09&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
+
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com?user=itsroshan09&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
+
+</div>
+
+---
+
+## 🎯 Current Learning Goals
+
+- Strengthening Java and object-oriented programming fundamentals.
+- Deepening Hibernate and Spring Data JPA knowledge.
+- Building secure REST APIs with Spring Security.
+- Understanding database transactions and query optimization.
+- Improving automated testing and CI/CD practices.
+- Learning software architecture and system design.
+- Building reliable and maintainable full-stack applications.
+
+---
+
+## 🤝 Let's Connect
+
+I'm interested in connecting with developers, collaborating on meaningful projects, and learning from the engineering community.
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/roshan-patil-dev/">
+<img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+
+<a href="mailto:patilroshankishor@gmail.com">
+<img src="https://img.shields.io/badge/Send%20an%20Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+
+<br/><br/>
+
+<i>Thanks for visiting my profile! Let's build something meaningful. 🚀</i>
+
+</div>
