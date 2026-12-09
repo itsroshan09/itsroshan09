@@ -160,9 +160,18 @@ Explore my other projects covering web development, Android applications, progra
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=itsroshan09&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub statistics"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=itsroshan09&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=itsroshan09&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"
+    alt="GitHub Statistics"
+    height="165"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=itsroshan09&layout=compact&theme=tokyonight&hide_border=true"
+    alt="Most Used Languages"
+    height="165"
+  />
+</p>
 
 <br/><br/>
 
