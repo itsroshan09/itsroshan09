@@ -38,7 +38,7 @@
 - 🧪 Focused on writing testable and maintainable code.
 - 🌱 Continuously improving my engineering and problem-solving skills.
 
-**Current focus:** Building production-style Java applications using Spring Boot, PostgreSQL, React, and TypeScript.
+**Current focus:** Building production-style Java applications using Spring Boot, PostgreSQL, React, and TypeScript, and developing DBVerse, a Git-inspired database version control system.
 
 <br clear="right"/>
 
@@ -96,7 +96,65 @@ A full-stack incident management application that centralizes incident reporting
 
 **Architecture:** Modular Monolith.
 
-### 2. More Projects
+### 2. DBVerse — Git-Inspired Database Version Control System
+
+<a href="https://github.com/BaranguleSHAMBHU/DBVerse-CLI">
+<img src="https://img.shields.io/badge/Source%20Code-GitHub-black?style=for-the-badge&logo=github" alt="DBVerse source code"/>
+</a>
+<a href="https://github.com/BaranguleSHAMBHU/DBVerse-CLI/actions">
+<img src="https://img.shields.io/badge/CI-GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="DBVerse CI"/>
+</a>
+<img src="https://img.shields.io/badge/Version-0.6.0-6DB33F?style=for-the-badge" alt="DBVerse version 0.6.0"/>
+
+A collaborative final-year engineering project that brings Git-inspired version control to existing PostgreSQL databases. DBVerse provides a local middleware layer for tracking, comparing, branching, merging, and selectively recovering database changes without replacing PostgreSQL.
+
+**Technology Stack:**
+
+- Java 21, Picocli, JDBC
+- PostgreSQL 16+
+- Maven, JUnit 5
+- Docker, GitHub Actions
+- SHA-256 content-addressed local storage
+
+**Key Engineering Features:**
+
+- Row-level commits, version history, and historical state reconstruction.
+- Isolated database branches and transaction-aware three-way merging.
+- Column-level conflict detection and persistent conflict resolution.
+- Dependency-aware selective recovery with foreign-key validation.
+- Transaction capture, audit history, and durable checkpoints.
+- History-aware schema evolution, including supported column additions, renames, and datatype widening.
+- Schema-aware historical comparisons and branch merging.
+- Preview-based transactional execution, stale-plan protection, and crash recovery for supported operations.
+- Cross-platform CLI distribution with SHA-256 archive verification.
+
+**My Contributions:**
+
+- Implemented branch merging, conflict resolution, and transactional merge execution.
+- Developed history-aware schema evolution and schema compatibility validation.
+- Implemented production benchmarking and optimized merge and recovery performance.
+- Improved modularity, repository integrity, and transaction reliability.
+- Implemented automated CI/CD verification and cross-platform distribution packaging.
+
+**Verified Quality and Performance Metrics:**
+
+| Metric | Result |
+|---|---:|
+| Full regression suite | **699 passed** |
+| Failures, errors, and skipped tests | 0 |
+| Benchmark scale | **100,000 rows** |
+| Merge apply median at 100,000 rows | ~8.30 s → ~4.27 s |
+| Recovery apply median at 100,000 rows | ~4.31 s → ~2.60 s |
+| Linux and Windows CI checks | Passed |
+| Versioned distribution | v0.6.0 |
+
+*Performance results are from isolated PostgreSQL benchmark workloads; timings depend on the environment and workload.*
+
+**Architecture:** Modular Java CLI with a PostgreSQL integration layer, content-addressed storage, schema history, merge engine, and recovery engine.
+
+**Current Status:** Core database version control and production engineering are completed. Remote repository synchronization, team collaboration, and a web management platform are planned next.
+
+### 3. More Projects
 
 Explore my other projects covering web development, Android applications, programming, and database-driven applications.
 
@@ -155,6 +213,7 @@ Explore my other projects covering web development, Android applications, progra
 </p>
 
 ---
+
 ## 🎯 Current Learning Goals
 
 - Strengthening Java and object-oriented programming fundamentals.
