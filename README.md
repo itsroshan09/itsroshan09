@@ -93,6 +93,7 @@ I worked on the React and TypeScript interface during IEEE IAMPro. In a follow-u
 | **Quality** | JUnit 5, Mockito and Maven for testing, GitHub Actions for Linux and Windows builds |
 | **Interfaces** | React and TypeScript for dashboards, Picocli for command-line tools |
 
+
 ## Beyond the code
 
 - **IEEE Pune Section** · Secretary, SIGHT Chapter
